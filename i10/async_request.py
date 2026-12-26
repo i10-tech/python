@@ -114,9 +114,9 @@ class AsyncRequest(Generic[T]):
             if async_client is None:
                 raise I10Error(
                     code=500,
-                    message="No async HTTP client configured. Install httpx with: pip install i10[async]",
+                    message="No async HTTP client configured. Install httpx with: pip install i10-sdk[async]",
                     error_type="AsyncClientNotConfigured",
-                    suggested_action="Run: pip install i10[async]",
+                    suggested_action="Run: pip install i10-sdk[async]",
                 )
 
             kwargs: Dict[str, Any] = {

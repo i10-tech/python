@@ -13,7 +13,7 @@ from .drafts._inbox_drafts import InboxDrafts
 from .labels._inbox_labels import InboxLabels
 from .threads._inbox_threads import InboxThreads
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:

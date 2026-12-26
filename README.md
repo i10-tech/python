@@ -7,13 +7,13 @@ Documentation: [https://docs.i10.tech](https://docs.i10.tech)
 ## Install
 
 ```bash
-pip install i10
+pip install i10-sdk
 ```
 
 For async support via `httpx`:
 
 ```bash
-pip install "i10[async]"
+pip install "i10-sdk[async]"
 ```
 
 Requires Python 3.10 or later.
@@ -75,7 +75,7 @@ batch = i10.Batch.send(params)
 print(batch["data"])
 ```
 
-Send an email asynchronously (requires `pip install "i10[async]"`):
+Send an email asynchronously (requires `pip install "i10-sdk[async]"`):
 
 ```py
 import asyncio

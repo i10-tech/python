@@ -9,7 +9,7 @@ from i10.security_checks._security_check import (SecurityCheck,
                                                  SecurityCheckFinding,
                                                  SecurityCheckId)
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:

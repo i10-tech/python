@@ -11,7 +11,7 @@ from i10.domains.claims._domain_claims import DomainClaims
 from i10.domains.forge._domain_forge import DomainForge
 from i10.pagination_helper import PaginationHelper
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:

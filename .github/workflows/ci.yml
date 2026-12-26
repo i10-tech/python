@@ -85,11 +85,11 @@ jobs:
           set -euo pipefail
           version=$(python -c 'import re; print(re.search(r"__version__ = \"([^\"]+)\"", open("i10/version.py", encoding="utf8").read()).group(1))')
           status=$(curl -sS --retry 3 -o /dev/null -w '%{http_code}' \
-            "https://pypi.org/pypi/i10/${version}/json")
+            "https://pypi.org/pypi/i10-sdk/${version}/json")
           case "$status" in
-            200) echo "i10 ${version} is already on PyPI." ;;
+            200) echo "i10-sdk ${version} is already on PyPI." ;;
             404) echo "new=true" >> "$GITHUB_OUTPUT" ;;
-            *) echo "::error::PyPI answered ${status} for i10 ${version}"; exit 1 ;;
+            *) echo "::error::PyPI answered ${status} for i10-sdk ${version}"; exit 1 ;;
           esac
       - name: Build distribution
         if: steps.pypi.outputs.new == 'true'

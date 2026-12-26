@@ -8,7 +8,7 @@ from i10 import request
 from i10._base_response import BaseResponse
 from i10.pagination_helper import PaginationHelper
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:

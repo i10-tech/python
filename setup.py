@@ -15,7 +15,7 @@ else:
     install_requires = ["requests>=2.33.0", "typing_extensions>=4.4.0"]
 
 setup(
-    name="i10",
+    name="i10-sdk",
     version=version,
     description="Python library for the i10 API.",
     long_description=open("README.md", encoding="utf8").read(),

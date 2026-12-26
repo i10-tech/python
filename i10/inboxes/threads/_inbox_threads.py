@@ -12,7 +12,7 @@ from ._inbox_thread import (InboxThread, InboxThreadSearchResult,
 from .emails._inbox_thread_emails import InboxThreadEmails
 from .labels._inbox_thread_labels import InboxThreadLabels
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:

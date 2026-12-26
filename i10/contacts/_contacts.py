@@ -12,7 +12,7 @@ from ._topics import Topics
 from .imports._contact_imports import ContactImports
 from .segments._contact_segments import ContactSegments
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:

@@ -10,7 +10,7 @@ from ._automation import (Automation, AutomationConnection, AutomationListItem,
                           AutomationRun, AutomationRunListItem,
                           AutomationStatus, AutomationStep)
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:

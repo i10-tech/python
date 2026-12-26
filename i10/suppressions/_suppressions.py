@@ -10,7 +10,7 @@ from i10.suppressions.batch._suppressions_batch import SuppressionsBatch
 
 from ._suppression import Suppression, SuppressionListItem, SuppressionOrigin
 
-# Async imports (optional - only available with pip install i10[async])
+# Async imports (optional - only available with pip install i10-sdk[async])
 try:
     from i10.async_request import AsyncRequest
 except ImportError:
