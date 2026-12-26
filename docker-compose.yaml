@@ -1,0 +1,12 @@
+version: '3.4'
+services:
+  # Used for dev testing and integration testing
+  app:
+    build:
+      context: .
+    command: sleep infinity
+    environment:
+      I10_API_KEY: ${I10_API_KEY}
+      I10_API_URL: ${I10_API_URL} # defaults value https://api.i10.tech
+    volumes:
+      - .:/app
